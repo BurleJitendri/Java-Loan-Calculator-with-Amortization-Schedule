@@ -1,0 +1,6 @@
+com\example\loancalc\SimpleInterestLoan.class
+com\example\loancalc\Main.class
+com\example\loancalc\FixedRateLoan.class
+com\example\loancalc\AmortizationEntry.class
+com\example\loancalc\Loan.class
+com\example\loancalc\LoanCalculatorCLI.class
